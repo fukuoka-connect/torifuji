@@ -611,40 +611,138 @@ document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 // i18n
 const i18n={
 ko:{
+  // Nav
+  nav_menu:'나베야키 라멘',nav_menu2:'메뉴',nav_access:'오시는 길',
+  // Hero
   hero_h1:'이자카야가 진심으로 만든<br>나베야키 라멘,<br>모르면 손해입니다.',
   hero_sub:'시메마치의 토리후지가 3월 리뉴얼과 함께 런치 영업을 시작. 이자카야의 육수와 나베야키라는 새로운 발상이 만든 유일무이한 한 그릇.',
+  hero_menu_btn:'메뉴 보기',
+  // Strip
+  strip1:'넉넉한 좌석',strip2v:'새벽 3시까지',strip2:'야간 영업 중',strip3:'주차장 완비',strip4:'런치 가격',
+  // Pain
+  pain_label:'Lunch Problem',
   pain_h2:'시메마치 런치,<br>이런 상태 아닌가요?',
   pain1:'항상 같은 체인점 로테이션. 런치 선택지가 너무 적어서 월요일이면 벌써 "이번 주 어디 가지?"에서 막힘.',
   pain2:'"싸기만 한" 런치에 질렸다. 가격은 싸도 맛에 만족할 수 없다. 그렇다고 고급 런치를 매일은 무리.',
   pain3:'15시까지 영업하는 가게가 없다. 늦은 점심시간이면 라스트오더 종료. 선택지가 더 좁아진다.',
-  menu_h2:'런치 메뉴',
+  // Concept
+  concept_title:'이자카야 육수로 만든 나베야키 라멘.',
+  concept1:'이자카야이기에 가능한 발상. 저녁 준비에서 쌓아온 육수 기술을 라멘에 쏟아붓다.',
+  concept2:'뜨거운 뚝배기로 제공하기에 마지막 한 입까지 식지 않습니다. 이자카야의 진심이 담긴, 여기서만 먹을 수 있는 한 그릇.',
+  concept3:'라멘집에서는 도달할 수 없는, 이자카야의 육수 파워. 그것이 토리후지의 나베야키 라멘입니다.',
+  // Situation
+  sit_h2:'이런 때, 토리후지 런치.',
+  sit1_h3:'항상 같은 런치에 질린 날',sit1_p:'체인점 로테이션에서 벗어나고 싶은 당신에게. 이자카야 육수가 효과적인 나베야키 라멘으로 특별한 점심을.',
+  sit2_h3:'늦은 점심시간인 날',sit2_p:'14시가 지나도 괜찮습니다. 15시까지 영업하니까, 서두르지 않고 뜨거운 한 그릇을 즐길 수 있습니다.',
+  sit3_h3:'든든하게 먹고 싶은 날',sit3_p:'나베야키 라멘 + 토리메시로 만복 세트. 든든하게 먹고 싶은 남성에게도 이자카야 퀄리티의 볼륨으로 응합니다.',
+  // Menu
+  menu_h2:'런치 메뉴',menu_sub:'11:00〜15:00 / 화요일 정기휴무',
+  menu_tag1:'인기 No.1',menu_tag2:'프리미엄',
   menu1_name:'나베야키 라멘',menu1_desc:'이자카야의 육수×뚝배기. 마지막까지 뜨거운 채로.',
   menu2_name:'특선 나베야키 라멘',menu2_desc:'재료를 듬뿍 올린 스페셜 버전.',
   menu3_name:'토리후지의 토리메시',menu3_desc:'세트로 주문하고 싶은 신메뉴.',
+  // Why
+  why_h2:'토리후지 런치가 선택받는 이유',
+  why1_h3:'이자카야의 육수 파워',why1_p:'저녁 준비에서 매일 우려내는 육수를 아낌없이 사용. 라멘 전문점에는 없는 깊은 맛.',
+  why2_h3:'15시까지의 여유',why2_p:'늦은 점심시간이어도 괜찮습니다. 14시대에 와도 서두르지 않고 뜨거운 한 그릇을.',
+  why3_h3:'리뉴얼된 깨끗한 매장',why3_p:'2026년 3월 전면 개장. 이자카야 특유의 "지저분함" 제로. 청결한 공간에서 런치를.',
+  // Renewal
+  renewal_h2:'3월 20일,<br>새롭게 태어났습니다.',
+  renewal1:'2026년 3월 20일, 토리후지는 매장을 대폭 개장하고 리뉴얼 오픈.',
+  renewal2:'그와 동시에 런치 영업을 시작했습니다. 저녁만이었던 토리후지의 맛을 낮에도 전하고 싶다. 그 마음에서 태어난 것이 "나베야키 라멘"입니다.',
+  renewal3:'이자카야만의 발상으로 고안된 신메뉴. 꼭 한번 드셔 보세요.',
+  // Coupon
+  coupon_tag:'리뉴얼 기념',coupon_h3:'바삭바삭 닭튀김<br>1접시 서비스',
+  coupon_desc:'방문 시 "홈페이지를 봤습니다"라고 말씀해 주세요. 1그룹당 1접시.',
+  coupon_expire:'유효기간: 2026년 4월 말까지',
+  // Voice
   voice_h2:'고객의 목소리',
   voice1:'나베야키 라멘, 다른 곳에 없는 맛. 이자카야 육수가 확실히 느껴지고, 안 식는 게 최고. 900엔은 너무 저렴.',
+  voice1_meta:'시메마치 근무 40대 남성',
   voice2:'리뉴얼한 매장이 깨끗해서 놀랐다. 15시까지 하니까 늦은 점심시간인 나에게 정말 도움.',
+  voice2_meta:'인근 오피스 근무 30대 남성',
   voice3:'저녁엔 자주 왔는데, 런치는 처음. 낮에도 이 퀄리티를 내는 건 역시 토리후지.',
+  voice3_meta:'단골 고객',
+  // CTA
+  cta_h2:'이자카야가 진심으로 만든<br>나베야키 라멘,<br>드시러 오지 않겠습니까?',
+  cta_note:'※ 런치는 좌석 한정. 혼잡 시 전화 예약을 추천합니다.',
   cta_phone:'전화로 예약하기',cta_web:'WEB 예약（Hotpepper）',
+  cta_time:'런치 11:00〜15:00 / 화요일 정기휴무',
+  // Access
   access_h2:'매장 정보',
+  acc_name:'매장명',acc_addr:'주소',acc_addr_v:'후쿠오카현 카스야군 시메마치 미나미사토 6-20-20',
+  acc_tel:'전화',acc_lunch:'런치',acc_dinner:'디너',
+  acc_dinner_v:'수~토 18:00~27:00 / 일·월 18:00~24:00',
+  acc_closed:'정기휴무',acc_closed_v:'매주 화요일',
+  acc_park:'주차장',acc_park_v:'4대',acc_seat:'좌석',
+  acc_pay:'결제',acc_pay_v:'현금 / 카드 / PayPay',
 },
 en:{
+  // Nav
+  nav_menu:'Nabeyaki Ramen',nav_menu2:'Menu',nav_access:'Access',
+  // Hero
   hero_h1:'An izakaya\'s<br>serious nabeyaki ramen.<br>You\'re missing out.',
   hero_sub:'Torifuji in Shime-machi starts lunch service with its March renewal. A one-of-a-kind bowl born from izakaya dashi and nabeyaki innovation.',
+  hero_menu_btn:'View Menu',
+  // Strip
+  strip1:'Spacious seating',strip2v:'Until 3 AM',strip2:'Open late nights',strip3:'Parking available',strip4:'Lunch price',
+  // Pain
+  pain_label:'Lunch Problem',
   pain_h2:'Tired of the same<br>lunch routine?',
   pain1:'Same chain restaurant rotation every week. So few lunch options that by Monday you\'re already stuck on "where to eat?".',
   pain2:'Tired of "cheap but bland" lunches. Low price but no satisfaction. But fancy lunch every day isn\'t realistic either.',
   pain3:'No restaurants open until 3 PM. Late lunch break means last order is over. Even fewer options.',
-  menu_h2:'Lunch Menu',
-  menu1_name:'Nabeyaki Ramen',menu1_desc:'Izakaya dashi × clay pot. Hot until the last drop.',
+  // Concept
+  concept_title:'Nabeyaki ramen, made with izakaya dashi.',
+  concept1:'An idea only an izakaya could have. Pouring the dashi expertise built through nightly prep into ramen.',
+  concept2:'Served in a piping hot clay pot, it stays warm to the last drop. The izakaya\'s best effort, a bowl you can only find here.',
+  concept3:'A depth of flavor ramen shops can\'t achieve \u2014 the power of izakaya dashi. That\'s Torifuji\'s nabeyaki ramen.',
+  // Situation
+  sit_h2:'Perfect for moments like these.',
+  sit1_h3:'When you\'re tired of the usual',sit1_p:'Break free from the chain restaurant rotation. A special lunch with rich izakaya dashi nabeyaki ramen.',
+  sit2_h3:'When your lunch break runs late',sit2_p:'Even past 2 PM, no problem. Open until 3 PM, so take your time and enjoy a piping hot bowl.',
+  sit3_h3:'When you want a hearty meal',sit3_p:'Nabeyaki ramen + chicken rice for the ultimate combo. Izakaya-quality portions to satisfy big appetites.',
+  // Menu
+  menu_h2:'Lunch Menu',menu_sub:'11:00\u201315:00 / Closed Tuesdays',
+  menu_tag1:'#1 Popular',menu_tag2:'Premium',
+  menu1_name:'Nabeyaki Ramen',menu1_desc:'Izakaya dashi \u00d7 clay pot. Hot until the last drop.',
   menu2_name:'Premium Nabeyaki Ramen',menu2_desc:'Loaded with premium toppings.',
   menu3_name:'Torifuji Chicken Rice',menu3_desc:'The perfect side dish.',
+  // Why
+  why_h2:'Why Torifuji for Lunch',
+  why1_h3:'Izakaya Dashi Power',why1_p:'Using the dashi prepared daily for evening service. A depth of flavor you won\'t find at ramen-only shops.',
+  why2_h3:'Open Until 3 PM',why2_p:'Late lunch break? No problem. Come at 2 PM and still enjoy a hot bowl without rushing.',
+  why3_h3:'Newly Renovated Interior',why3_p:'Fully renovated in March 2026. Clean, modern space \u2014 none of the typical izakaya roughness.',
+  // Renewal
+  renewal_h2:'March 20th,<br>A Fresh Start.',
+  renewal1:'On March 20, 2026, Torifuji underwent a major renovation and reopened.',
+  renewal2:'At the same time, we started lunch service. We wanted to bring Torifuji\'s flavors to daytime as well. That\'s how "Nabeyaki Ramen" was born.',
+  renewal3:'A new menu item conceived with izakaya ingenuity. Come try it for yourself.',
+  // Coupon
+  coupon_tag:'Renewal Special',coupon_h3:'Crispy Fried Chicken<br>One Free Plate',
+  coupon_desc:'Just tell us "I saw the website" when you visit. One plate per group.',
+  coupon_expire:'Valid until: End of April 2026',
+  // Voice
   voice_h2:'Customer Reviews',
-  voice1:'Nabeyaki ramen — a taste you can\'t find anywhere else. The izakaya dashi really comes through, and it stays hot. 900 yen is a steal.',
+  voice1:'Nabeyaki ramen \u2014 a taste you can\'t find anywhere else. The izakaya dashi really comes through, and it stays hot. 900 yen is a steal.',
+  voice1_meta:'40s male, works in Shime-machi',
   voice2:'Surprised how clean the renovated interior is. Open until 3 PM, which is a lifesaver for my late lunch break.',
+  voice2_meta:'30s male, nearby office worker',
   voice3:'I\'m a regular for dinner, but first time for lunch. Impressed they deliver this quality during the day too.',
+  voice3_meta:'Regular customer',
+  // CTA
+  cta_h2:'An izakaya\'s serious<br>nabeyaki ramen.<br>Come try it.',
+  cta_note:'\u203B Lunch seating is limited. We recommend calling ahead during busy times.',
   cta_phone:'Call to Reserve',cta_web:'Book Online (Hotpepper)',
+  cta_time:'Lunch 11:00\u201315:00 / Closed Tuesdays',
+  // Access
   access_h2:'Store Information',
+  acc_name:'Name',acc_addr:'Address',acc_addr_v:'6-20-20 Minamisato, Shime-machi, Kasuya-gun, Fukuoka',
+  acc_tel:'Phone',acc_lunch:'Lunch',acc_dinner:'Dinner',
+  acc_dinner_v:'Wed\u2013Sat 18:00\u201327:00 / Sun\u30fbMon 18:00\u201324:00',
+  acc_closed:'Closed',acc_closed_v:'Every Tuesday',
+  acc_park:'Parking',acc_park_v:'4 spaces',acc_seat:'Seats',
+  acc_pay:'Payment',acc_pay_v:'Cash / Card / PayPay',
 }
 };
 function switchLang(lang){
